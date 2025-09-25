@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 95.81 95.91">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        stroke: #e6edf8;
+        stroke-width: .95px;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #d5e5f6;
+        stroke-width: .47px;
+      }
+
+      .cls-3 {
+        fill: #c8dff4;
+      }
+
+      .cls-4 {
+        opacity: .95;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #e63b35;
+      }
+
+      .cls-4, .cls-6 {
+        isolation: isolate;
+      }
+
+      .cls-6 {
+        fill: #f26b6d;
+        opacity: .18;
+      }
+
+      .cls-7 {
+        fill: #f5f8fd;
+      }
+    </style>
+  </defs>
+  <g id="icon">
+    <rect class="cls-1" x="10.03" y=".37" width="75.75" height="94.68" rx="6.63" ry="6.63"/>
+    <path class="cls-5" d="M66.84.37h11.93c3.87,0,7.01,3.14,7.01,7.01v11.93h-9.47L66.84.37Z"/>
+    <path class="cls-6" d="M66.84.37l9.47,18.94h-9.47V.37Z"/>
+    <path class="cls-7" d="M15.71,6.05c22.72,14.2,41.66,12.31,64.38,0v74.8c-22.72,10.41-41.66,10.41-64.38,0V6.05Z"/>
+    <g>
+      <path class="cls-3" d="M21.87,17.41h40.71c1.31,0,2.37,1.06,2.37,2.37h0c0,1.31-1.06,2.37-2.37,2.37H21.87c-1.31,0-2.37-1.06-2.37-2.37h0c0-1.31,1.06-2.37,2.37-2.37Z"/>
+      <path class="cls-3" d="M21.87,29.72h55.86c1.31,0,2.37,1.06,2.37,2.37h0c0,1.31-1.06,2.37-2.37,2.37H21.87c-1.31,0-2.37-1.06-2.37-2.37h0c0-1.31,1.06-2.37,2.37-2.37Z"/>
+      <path class="cls-3" d="M21.87,42.03h31.24c1.31,0,2.37,1.06,2.37,2.37h0c0,1.31-1.06,2.37-2.37,2.37h-31.24c-1.31,0-2.37-1.06-2.37-2.37h0c0-1.31,1.06-2.37,2.37-2.37Z"/>
+    </g>
+    <path class="cls-4" d="M61.16,74.22h11.36l-5.68,9.47-5.68-9.47Z"/>
+    <rect class="cls-2" x="10.27" y=".6" width="75.27" height="94.21" rx="6.63" ry="6.63"/>
+  </g>
+</svg>
